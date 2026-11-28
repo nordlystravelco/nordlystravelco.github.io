@@ -436,7 +436,7 @@ export const DATA = {
    ],
    "why": "North Iceland feels different: quieter, wilder and often drier than the south — ideal for travellers who want to go beyond the typical route.",
    "facts": [
-    "Akureyri is Iceland's largest town outside the capital region.",
+    "Akureyri is the largest town in North Iceland, often called the capital of the North.",
     "Its traffic lights show red hearts.",
     "Goðafoss, the 'waterfall of the gods', is about 35 minutes away."
    ],
@@ -519,21 +519,21 @@ export const DATA = {
      "label": "3-day discovery",
      "days": 3,
      "price": 900,
-     "note": "Reykjavík, Seljalandsfoss, Skógafoss and Vík."
+     "note": "Reykjavík, the Golden Circle, Seljalandsfoss, Skógafoss and Vík — a condensed version of days 1–4."
     },
     {
      "id": "5d",
      "label": "5-day escape",
      "days": 5,
      "price": 1350,
-     "note": "Adds Reynisfjara and Jökulsárlón with Diamond Beach."
+     "note": "Adds Reynisfjara and Jökulsárlón with Diamond Beach, with a faster return."
     },
     {
      "id": "7d",
      "label": "7-day immersive experience",
      "days": 7,
      "price": 1850,
-     "note": "The full journey with slower days and a guided glacier walk concept."
+     "note": "The full itinerary shown, with slower days and a guided glacier walk concept."
     }
    ],
    "includes": [
@@ -585,8 +585,8 @@ export const DATA = {
        "reykjavik",
        "golden-circle"
       ],
-      "km": 230,
-      "text": "Þingvellir's rift valley early, Strokkur at midday, Gullfoss in the afternoon light.",
+      "km": 125,
+      "text": "Þingvellir's rift valley early, Strokkur at midday, Gullfoss in the afternoon light; overnight in the countryside.",
       "moment": "Geothermal rye bread, baked in the ground."
      },
      "b": {
@@ -618,7 +618,7 @@ export const DATA = {
        "snaefellsnes",
        "golden-circle"
       ],
-      "km": 230,
+      "km": 270,
       "text": "Return east through Þingvellir and Haukadalur as conditions improve.",
       "moment": "Greenhouse lunch powered by geothermal heat."
      }
@@ -678,6 +678,15 @@ export const DATA = {
       "km": 20,
       "text": "Sunrise at Diamond Beach and a guided glacier walk concept with certified guides.",
       "moment": "Saga and folklore evening."
+     },
+     "b": {
+      "title": "Black sand, now in calm weather",
+      "stops": [
+       "vik"
+      ],
+      "km": 30,
+      "text": "With the storm gone, Reynisfjara with a full safety briefing — or Dyrhólaey's viewpoint if warnings remain.",
+      "moment": "The story of the lopapeysa wool sweater."
      }
     },
     {
@@ -738,7 +747,7 @@ export const DATA = {
      "label": "Essential",
      "days": 6,
      "price": 1300,
-     "note": "6 days. Plan A / Plan B route guide, daily local moment, Digital Passport concept, guesthouse stays."
+     "note": "6 days (a condensed version of the itinerary shown). Plan A / Plan B route guide, daily local moment, Digital Passport concept, guesthouse stays."
     },
     {
      "id": "explorer",
@@ -815,7 +824,7 @@ export const DATA = {
        "snaefellsnes",
        "golden-circle"
       ],
-      "km": 230,
+      "km": 270,
       "text": "The classic loop, timed to avoid the busiest hours.",
       "moment": "Geothermal rye bread."
      },
@@ -976,21 +985,21 @@ export const DATA = {
      "label": "4-day retreat",
      "days": 4,
      "price": 1500,
-     "note": "Reykjavík and Snæfellsnes with two dark-sky evenings."
+     "note": "Reykjavík and Snæfellsnes with two dark-sky evenings (days 1–3, then back to Reykjavík)."
     },
     {
      "id": "6d",
      "label": "6-day experience",
      "days": 6,
      "price": 2050,
-     "note": "Adds Akureyri and the north's longer winter nights."
+     "note": "Adds the journey north to Akureyri and Goðafoss (days 1–5, then a domestic flight concept back)."
     },
     {
      "id": "8d",
      "label": "8-day extended retreat",
      "days": 8,
      "price": 2600,
-     "note": "Adds Mývatn, geothermal baths and more chances for clear skies."
+     "note": "The full itinerary shown: adds Mývatn, geothermal baths and more chances for clear skies."
     }
    ],
    "includes": [
@@ -1048,21 +1057,20 @@ export const DATA = {
        "reykjavik",
        "golden-circle"
       ],
-      "km": 230,
-      "text": "Frozen Gullfoss and steaming Haukadalur; dark-sky evening in the countryside.",
+      "km": 125,
+      "text": "Frozen Gullfoss and steaming Haukadalur; dark-sky evening at a countryside lodge.",
       "moment": "Geothermal rye bread."
      }
     },
     {
      "a": {
-      "title": "North to Akureyri",
+      "title": "The peninsula by day and night",
       "stops": [
-       "snaefellsnes",
-       "akureyri"
+       "snaefellsnes"
       ],
-      "km": 330,
-      "text": "Only if roads are open: the journey north to the capital of the North.",
-      "moment": "Akureyri cafés and the heart-shaped lights."
+      "km": 90,
+      "text": "Arnarstapi's snowy cliffs and black churches by day; a second dark-sky evening if clouds allow.",
+      "moment": "Saga storytelling by the fire."
      },
      "b": {
       "title": "Southern waterfalls",
@@ -1078,14 +1086,14 @@ export const DATA = {
     },
     {
      "a": {
-      "title": "Mývatn's winter world",
+      "title": "North to Akureyri",
       "stops": [
-       "akureyri",
-       "myvatn"
+       "snaefellsnes",
+       "akureyri"
       ],
-      "km": 100,
-      "text": "Goðafoss in winter, then steaming lava fields and an evening geothermal soak.",
-      "moment": "Yule Lads at Dimmuborgir."
+      "km": 330,
+      "text": "Only if mountain passes are open: the journey north to the capital of the North.",
+      "moment": "Akureyri cafés and the heart-shaped traffic lights."
      },
      "b": {
       "title": "Vík under dark skies",
@@ -1096,6 +1104,90 @@ export const DATA = {
       "km": 35,
       "text": "A quiet village base; aurora evening if clouds clear.",
       "moment": "Wool traditions of Vík."
+     }
+    },
+    {
+     "a": {
+      "title": "Goðafoss & the fjord",
+      "stops": [
+       "akureyri"
+      ],
+      "km": 80,
+      "text": "Goðafoss in winter and a calm day by Eyjafjörður; evening aurora outing following the cloud forecast.",
+      "moment": "Meeting Icelandic horses in the snow."
+     },
+     "b": {
+      "title": "Black beach, safely",
+      "stops": [
+       "vik"
+      ],
+      "km": 40,
+      "text": "Reynisfjara viewed from a safe distance in winter light; a slow evening in the village.",
+      "moment": "Troll legends of Reynisdrangar."
+     }
+    },
+    {
+     "a": {
+      "title": "Mývatn's winter world",
+      "stops": [
+       "akureyri",
+       "myvatn"
+      ],
+      "km": 100,
+      "text": "Steaming lava fields and frozen craters, then an evening geothermal soak.",
+      "moment": "Yule Lads folklore at Dimmuborgir."
+     },
+     "b": {
+      "title": "West to the Golden Circle",
+      "stops": [
+       "vik",
+       "golden-circle"
+      ],
+      "km": 180,
+      "text": "A relaxed drive west to a countryside lodge; dark-sky evening.",
+      "moment": "Greenhouse lunch powered by geothermal heat."
+     }
+    },
+    {
+     "a": {
+      "title": "Volcanic day & last night",
+      "stops": [
+       "myvatn"
+      ],
+      "km": 60,
+      "text": "Hverfjall, Dimmuborgir and the Hverir mud pots; a final patient aurora evening.",
+      "moment": "Bread baked in geothermal ground."
+     },
+     "b": {
+      "title": "Geothermal evening",
+      "stops": [
+       "golden-circle"
+      ],
+      "km": 40,
+      "text": "A slow day and a geothermal lagoon evening under (hopefully) clear skies.",
+      "moment": "Geothermal bathing traditions."
+     }
+    },
+    {
+     "a": {
+      "title": "Return to Reykjavík",
+      "stops": [
+       "myvatn",
+       "reykjavik"
+      ],
+      "km": 470,
+      "text": "A long winter drive south — or a domestic flight concept from Akureyri if roads are difficult.",
+      "moment": "A last kleina at a Reykjavík bakery."
+     },
+     "b": {
+      "title": "Return to Reykjavík",
+      "stops": [
+       "golden-circle",
+       "reykjavik"
+      ],
+      "km": 100,
+      "text": "Back to the capital for your flight home.",
+      "moment": "A last kleina at a Reykjavík bakery."
      }
     }
    ],

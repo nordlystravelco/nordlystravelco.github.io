@@ -461,7 +461,7 @@ body.menu-open { overflow: hidden; }
 .itin-day .moment { font-size: 12.5px; margin-top: 8px; color: var(--aurora); }
 .itin-day .changed { color: var(--warn); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; margin-left: 6px; }
 .planb-note { font-size: 13px; line-height: 1.5; padding: 12px 14px; border-radius: 10px; background: rgba(201,135,58,.14); border: 1px solid rgba(201,135,58,.35); margin-top: 12px; }
-.stats { display: flex; gap: 18px; font-size: 12px; margin-top: 12px; opacity: .85; }
+.stats { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 12px; margin-top: 12px; opacity: .85; }
 .stats b { display: block; font-family: var(--serif); font-size: 1.6rem; font-weight: 400; line-height: 1.1; }
 
 .dest-panel { position: absolute; z-index: 12; top: calc(var(--nav-h) + 20px); right: 20px; bottom: 20px; width: min(440px, calc(100% - 40px)); overflow-y: auto; color: var(--ice); transform: translateX(calc(100% + 30px)); transition: transform .7s var(--ease); scrollbar-width: thin; }

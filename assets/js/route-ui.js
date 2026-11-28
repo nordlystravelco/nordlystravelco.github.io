@@ -75,7 +75,8 @@ export async function mountExplorer(section) {
     $('[data-note]', ui).innerHTML = state.plan === 'b'
       ? `<p class="planb-note"><b>Why Plan B?</b> ${esc(p.plan_b_reason)}</p>`
       : `<p class="small" style="opacity:.75;margin:12px 0 0">Plan A — the preferred route in suitable weather and road conditions.</p>`;
-    $('[data-stats]', ui).innerHTML = `<div><b>${p.days.length}</b>days</div><div><b>~${km.toLocaleString('en-GB')}</b>km total</div><div><b>~${Math.round(km / 70)}</b>h driving</div><div><b>${stops.length}</b>stops</div>`;
+    $('[data-stats]', ui).innerHTML = `<div><b>${p.days.length}</b>days</div><div><b>~${km.toLocaleString('en-GB')}</b>km total</div><div><b>~${Math.round(km / 70)}</b>h driving</div><div><b>${stops.length}</b>stops</div>` +
+      `<p class="tiny" style="flex-basis:100%;opacity:.6;margin:4px 0 0">Itinerary shown for the ${p.variants.at(-1).days}-day version${p.variants[0].days < p.days.length ? `; shorter versions (from ${p.variants[0].days} days) condense it` : ''}.</p>`;
     $('[data-days]', ui).innerHTML = `<button type="button" data-day="" aria-pressed="${state.day === null}">Whole route</button>` +
       p.days.map((d, i) => `<button type="button" data-day="${i}" aria-pressed="${state.day === i}">Day ${i + 1}${state.plan === 'b' && d.b ? ' •' : ''}</button>`).join('');
     $('[data-itin]', ui).innerHTML = p.days.map((d, i) => {
